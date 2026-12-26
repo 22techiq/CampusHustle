@@ -1,0 +1,22 @@
+{
+  "name": "campushustle-by-mcowino",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node server.js",
+    "build": "node -e \"console.log('CampusHustle build ready')\""
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.2",
+    "bcryptjs": "^2.4.3",
+    "cookie": "^1.0.2",
+    "jsonwebtoken": "^9.0.2",
+    "resend": "^4.6.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "vercel": "^41.6.0"
+  },
+  "engines": { "node": ">=20" }
+}
