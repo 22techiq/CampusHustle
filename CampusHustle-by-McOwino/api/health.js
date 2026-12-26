@@ -1,1 +1,0 @@
-const {db}=require("../lib/db");const {send,method,asyncHandler}=require("../lib/http");module.exports=asyncHandler(async(req,res)=>{if(!method(req,res,["GET"]))return;await db()`SELECT 1`;send(res,200,{status:"ok",database:"connected",app:"CampusHustle"});});

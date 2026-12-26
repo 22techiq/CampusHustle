@@ -1,2 +1,0 @@
-const {db}=require("../../lib/db");const {send,method,auth,asyncHandler}=require("../../lib/http");
-module.exports=asyncHandler(async(req,res)=>{if(!method(req,res,["GET"]))return;const u=auth(req);const rows=await db()`SELECT id,name,email,phone,role,institution,course,bio,skills,location,email_verified,created_at FROM users WHERE id=${u.sub} AND is_active=TRUE`;if(!rows.length)return send(res,401,{error:"Account unavailable"});send(res,200,{user:rows[0]});});
