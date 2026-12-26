@@ -1,0 +1,1 @@
+const {send,method,clearSession,asyncHandler}=require("../../lib/http");module.exports=asyncHandler(async(req,res)=>{if(!method(req,res,["POST"]))return;clearSession(res);send(res,200,{message:"Signed out"});});
